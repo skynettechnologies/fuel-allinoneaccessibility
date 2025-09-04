@@ -1,0 +1,17 @@
+{
+  "name": "skynettechnologies/fuel-allinoneaccessibility",
+  "description": "Quick Web Accessibility Implementation with All In One Accessibility!",
+  "type": "fuel-module",
+  "homepage": "https://skynettechnologies.com/",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Skynet Technologies USA LLC",
+      "email": "developer3@skynettechnologies.com"
+    }
+  ],
+  "require": {
+    "composer/installers": "~1.0"
+  },
+  "minimum-stability": "stable"
+}
